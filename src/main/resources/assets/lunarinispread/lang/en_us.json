@@ -1,0 +1,28 @@
+{
+  "quality.suffix.0": "[Poor]",
+  "quality.suffix.1": "[Bad]",
+  "quality.suffix.2": "[Average]",
+  "quality.suffix.3": "§a[Good]",
+  "quality.suffix.4": "§b[Excellent]",
+  "quality.suffix.5": "§d[Master]",
+  "tip.lunarinispread.should_not_eat_on_ground": "Should not eat on ground",
+  "tip.lunarinispread.cannot_eat_anymore": "Cannot eat anymore",
+  "tip.lunarinispread.these_dishes_taste_awful": "§5These dishes taste awful",
+  "tip.lunarinispread.these_dishes_are_ok": "§aThese dishes are ok",
+  "tip.lunarinispread.these_dishes_are_good": "§bThese dishes taste good!",
+  "tip.lunarinispread.these_dishes_are_great": "§dThese dishes are great!",
+  "tip.lunarinispread.not_full": "Not full yet",
+  "tooltip.lunarinispread.freshness": "Freshness:%s",
+
+  "effect.lunarinispread.beast_1": "beast(1)",
+  "effect.lunarinispread.beast_2": "beast(2)",
+  "effect.lunarinispread.fish_1": "fish(1)",
+  "effect.lunarinispread.fish_2": "fish(2)",
+  "effect.lunarinispread.flow_1": "flow(1)",
+  "effect.lunarinispread.flow_2": "flow(2)",
+  "effect.lunarinispread.golden_1": "golden(1)",
+  "effect.lunarinispread.monster_1": "monster(1)",
+  "effect.lunarinispread.monster_2": "monster(2)",
+  "effect.lunarinispread.sweet_1": "sweet(1)",
+  "effect.lunarinispread.sweet_2": "sweet(2)"
+}

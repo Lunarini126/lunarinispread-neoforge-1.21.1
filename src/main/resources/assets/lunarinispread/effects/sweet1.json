@@ -1,0 +1,20 @@
+{
+  "name": "Sweet Effect",
+  "color": 16760576,
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "id": "lunarinispread:sweet1.speed",
+      "operation": "addition",
+      "amount": 100,
+      "duration": 100
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "id": "lunarinispread:sweet1.damage",
+      "operation": "addition",
+      "amount": 200,
+      "duration": 100
+    }
+  ]
+}

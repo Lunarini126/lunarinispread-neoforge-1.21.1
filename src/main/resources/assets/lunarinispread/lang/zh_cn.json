@@ -1,0 +1,28 @@
+{
+  "quality.suffix.0": "【极差】",
+  "quality.suffix.1": "【较差】",
+  "quality.suffix.2": "【一般】",
+  "quality.suffix.3": "§a【良好】",
+  "quality.suffix.4": "§b【极佳】",
+  "quality.suffix.5": "§d【大师】",
+  "tip.lunarinispread.should_not_eat_on_ground": "你不应该在地上吃饭",
+  "tip.lunarinispread.cannot_eat_anymore": "已经吃不下了！",
+  "tip.lunarinispread.these_dishes_taste_awful": "§5这桌饭菜太难吃了，令你两眼一黑！",
+  "tip.lunarinispread.these_dishes_are_ok": "§a这桌饭还不错",
+  "tip.lunarinispread.these_dishes_are_good": "§b这桌饭很好吃！",
+  "tip.lunarinispread.these_dishes_are_great": "§d这桌饭太棒了！",
+  "tip.lunarinispread.not_full": "你没吃饱",
+  "tooltip.lunarinispread.freshness": "新鲜度:%s",
+
+  "effect.lunarinispread.beast_1": "浅尝·走兽",
+  "effect.lunarinispread.beast_2": "主味·走兽",
+  "effect.lunarinispread.fish_1": "浅尝·游鱼",
+  "effect.lunarinispread.fish_2": "主味·游鱼",
+  "effect.lunarinispread.flow_1": "浅尝·飞禽",
+  "effect.lunarinispread.flow_2": "主味·飞禽",
+  "effect.lunarinispread.golden_1": "浅尝·黄金",
+  "effect.lunarinispread.monster_1": "浅尝·魔物",
+  "effect.lunarinispread.monster_2": "主味·魔物",
+  "effect.lunarinispread.sweet_1": "浅尝·甜食",
+  "effect.lunarinispread.sweet_2": "主味·甜食"
+}
