@@ -11,9 +11,6 @@ public class ModItems {
     public static final DeferredRegister.Items ITEMS =
             DeferredRegister.createItems(LunariniSpread.MOD_ID);
 
-    public static final DeferredItem<Item> CHOPSTICKS =
-            ITEMS.register("chopsticks", () -> new Chopsticks(new Item.Properties()));
-
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
     }
